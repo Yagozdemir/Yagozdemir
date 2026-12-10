@@ -1,37 +1,53 @@
 <h1 align="center">Yağız Özdemir</h1>
 
 <p align="center">
-  IT Support · Help Desk · Front-End Development
+  <strong>IT Support & Front-End Development</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Ankara-Türkiye-30363D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20to-Work-238636?style=flat-square" />
+  Ankara, Türkiye
+  <br><br>
+  <a href="https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Yagozdemir">GitHub</a>
 </p>
 
 ---
 
-### About Me
+### About
 
-Customer support experience at Zirve Software and 200 hours of Front-End Development training at BilgeAdam Academy.
+Customer support background with a focus on IT troubleshooting,
+software support and front-end development.
 
-Focused on IT Support, troubleshooting and building practical web applications.
+Building practical applications that connect technology with user needs.
 
-### Tech Stack
+### Technologies & Tools
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ps,windows&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ps,windows,vscode&theme=dark" />
 
-### Current Focus
+---
 
-- IT Help Desk & L1 Technical Support
-- Networking & Troubleshooting
-- IT Help Desk Ticket System — In Development
+### Current Project
+
+**IT Help Desk System** · *In Development*
+
+A modern service desk application featuring ticket management,
+dashboard analytics and user support workflows.
+
+`HTML5` `CSS3` `JavaScript` `LocalStorage`
+
+---
+
+### Professional Background
+
+**Zirve Software**  
+Customer Support Experience
+
+**BilgeAdam Academy**  
+Front-End Development · 200 Hours
 
 ---
 
 <p align="center">
-  <i>Learn. Build. Improve.</i>
+  <sub>Technology. Support. Development.</sub>
 </p>
