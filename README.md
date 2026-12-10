@@ -1,46 +1,37 @@
-# Yağız Özdemir
+<h1 align="center">Yağız Özdemir</h1>
 
-**IT Support | Help Desk | Customer Support | Front-End Development**
+<p align="center">
+  IT Support · Help Desk · Front-End Development
+</p>
 
-## About Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Ankara-Türkiye-30363D?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open%20to-Work-238636?style=flat-square" />
+</p>
 
-Based in Ankara, Türkiye.
+---
 
-I have experience in customer support and accounting software through Zirve Software. I also completed a 200-hour Front-End Development training program at BilgeAdam Academy.
+### About Me
 
-I am focused on improving my technical skills and building a career in IT Support, Help Desk and Software Support.
+Customer support experience at Zirve Software and 200 hours of Front-End Development training at BilgeAdam Academy.
 
-## Technical Skills
+Focused on IT Support, troubleshooting and building practical web applications.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=flat-square&logo=adobephotoshop&logoColor=white)
+### Tech Stack
 
-## Career Interests
+<img src="https://skillicons.dev/icons?i=html,css,js,ps,windows&theme=dark" />
 
-- IT Support & Help Desk
-- L1 Technical Support
-- Customer Support
-- Chat & Ticket Support
-- Software & ERP Support
-- Front-End Development
+### Current Focus
 
-## Learning Goals
-
-- IT Fundamentals
+- IT Help Desk & L1 Technical Support
 - Networking & Troubleshooting
-- Windows Administration
-- JavaScript Development
+- IT Help Desk Ticket System — In Development
 
-## Education & Certification
+---
 
-- Front-End Development — BilgeAdam Academy
-- 200 Hours | September 2023
-- Accounting and Finance — High School Diploma
-
-## Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/)
-
-Open to entry-level and remote job opportunities.
+<p align="center">
+  <i>Learn. Build. Improve.</i>
+</p>
