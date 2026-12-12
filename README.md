@@ -1,53 +1,87 @@
-<h1 align="center">Yağız Özdemir</h1>
+ <div align="center">
 
-<p align="center">
-  <strong>IT Support & Front-End Development</strong>
-</p>
+# Yağız Özdemir
 
-<p align="center">
-  Ankara, Türkiye
-  <br><br>
-  <a href="https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Yagozdemir">GitHub</a>
-</p>
+**IT Support • Help Desk • Front-End Development**
 
----
+Ankara, Türkiye | Open to Work
 
-### About
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yağız-özdemir-2a224a31a/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yagozdemir)
+[![Portfolio](https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yagozdemir.github.io/Home-work/)
 
-Customer support background with a focus on IT troubleshooting,
-software support and front-end development.
-
-Building practical applications that connect technology with user needs.
-
-### Technologies & Tools
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ps,windows,vscode&theme=dark" />
+</div>
 
 ---
 
-### Current Project
+## About Me
 
-**IT Help Desk System** · *In Development*
+Customer support professional with experience in accounting software support, technical troubleshooting and customer communication.
 
-A modern service desk application featuring ticket management,
-dashboard analytics and user support workflows.
+Passionate about technology, problem-solving and developing practical software solutions. Currently focused on IT support, service desk operations and front-end development.
+
+## Technical Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ps,windows,github,vscode&theme=dark" />
+</p>
+
+| Area | Skills |
+| :--- | :--- |
+| IT Support | Troubleshooting, User Support |
+| Development | HTML5, CSS3, JavaScript |
+| Software | Accounting Software Support |
+| Tools | Windows, GitHub, VS Code, Adobe Photoshop |
+| Customer Support | Communication, Problem Solving |
+
+---
+
+## Featured Project
+
+### DeskFlow — IT Service Desk
+
+**IT Service Desk & Ticket Management System**
+
+A web-based application designed to simplify technical support operations and ticket management.
+
+**Key Features**
+
+- Ticket management
+- Dashboard analytics
+- User support workflows
+- Local data storage
+
+**Technologies**
 
 `HTML5` `CSS3` `JavaScript` `LocalStorage`
 
 ---
 
-### Professional Background
+## Professional Background
 
-**Zirve Software**  
-Customer Support Experience
+**Zirve Accounting Software**  
+Customer Support & Software Support Experience
 
 **BilgeAdam Academy**  
-Front-End Development · 200 Hours
+Front-End Development — 200 Hours
 
 ---
 
-<p align="center">
-  <sub>Technology. Support. Development.</sub>
-</p>
+## Career Focus
+
+- IT Support & Help Desk
+- L1 Technical Support
+- Live Chat & Ticket Support
+- Software & ERP Support
+- Customer Support
+- Front-End Development
+
+---
+
+<div align="center">
+
+**Available for remote and on-site opportunities in Ankara.**
+
+<sub>Technology · Support · Development</sub>
+
+</div>
