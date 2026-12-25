@@ -6,7 +6,7 @@
 
 Ankara, Türkiye | Open to Work & Freelance
 
-[Portfolio](https://yagozdemir.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/) · [Email](mailto:yagozdemir0@gmail.com)
+[Portfolio](https://yagozdemir.github.io/) · [LinkedIn](https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/) · [Email](mailto:yagozdemir0@gmail.com)
 
 </div>
 
