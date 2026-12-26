@@ -20,7 +20,7 @@ development.
 
 ### Technologies & Tools
 
-![Skills](https://skillicons.dev/icons?i=html,css,js,git,github,vscode,ps)
+![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,threejs,vite,python,lua,robloxstudio,git,github,vscode,ps&perline=8)
 
 ### AI & Development Tools
 
