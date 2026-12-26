@@ -24,12 +24,7 @@ development.
 
 ### AI & Development Tools
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-202020?style=flat-square&logo=openai&logoColor=white)
-![Codex](https://img.shields.io/badge/OpenAI_Codex-202020?style=flat-square)
 ![Claude](https://img.shields.io/badge/Claude-202020?style=flat-square&logo=anthropic&logoColor=white)
-![Copilot](https://img.shields.io/badge/GitHub_Copilot-202020?style=flat-square&logo=githubcopilot&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-202020?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-202020?style=flat-square&logo=ollama&logoColor=white)
 
 ### Professional Background
 
