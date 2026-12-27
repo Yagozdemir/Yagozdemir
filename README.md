@@ -6,7 +6,7 @@
 
 ![Ankara, Türkiye](https://img.shields.io/badge/%F0%9F%93%8D_Ankara,_T%C3%BCrkiye-EA580C?style=flat-square) ![Open to Work & Freelance](https://img.shields.io/badge/Open_to_Work_%26_Freelance-16A34A?style=flat-square)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white)](https://yagozdemir.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yagozdemir0@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge)](https://yagozdemir.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yagozdemir0@gmail.com)
 
 </div>
 
