@@ -9,7 +9,6 @@
     .track { stroke: #425047; stroke-width: 1; }
     .pulse { fill: #d8ff68; animation: drift 6s ease-in-out infinite alternate; }
     @keyframes drift { from { transform: translateX(0) } to { transform: translateX(1050px) } }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation:none; transform:translateX(525px) } }
   </style>
   <rect class="bg" width="1200" height="120" rx="4"/>
   <path class="track" d="M72 31H1128"/>
