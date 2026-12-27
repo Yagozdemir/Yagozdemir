@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" role="img" aria-labelledby="title desc">
+  <title id="title">Explore. Build. Improve.</title>
+  <desc id="desc">Quiet animated footer matching the profile header.</desc>
+  <style>
+    text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .bg { fill: #101713; }
+    .word { fill: #f4f2e9; font-size: 25px; font-weight: 500; letter-spacing: .2px; }
+    .dot { fill: #d8ff68; }
+    .track { stroke: #425047; stroke-width: 1; }
+    .pulse { fill: #d8ff68; animation: drift 6s ease-in-out infinite alternate; }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(1050px) } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation:none; transform:translateX(525px) } }
+  </style>
+  <rect class="bg" width="1200" height="120" rx="4"/>
+  <path class="track" d="M72 31H1128"/>
+  <circle class="pulse" cx="72" cy="31" r="3"/>
+  <text class="word" x="72" y="82">Explore<tspan class="dot">.</tspan><tspan dx="17">Build</tspan><tspan class="dot">.</tspan><tspan dx="17">Improve</tspan><tspan class="dot">.</tspan></text>
+  <text x="1128" y="82" text-anchor="end" fill="#aeb9aa" font-size="13" font-weight="600" letter-spacing="2">KEEP MAKING</text>
+</svg>

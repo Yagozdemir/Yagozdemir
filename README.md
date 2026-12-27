@@ -1,10 +1,6 @@
  <div align="center">
 
-# Yağız Özdemir
-
-**Artificial Intelligence · AI-Assisted Development · Web Development**
-
-Ankara, Türkiye | Open to Work & Freelance
+<img src="assets/header.svg" width="100%" alt="Yağız Özdemir — Artificial Intelligence, AI-Assisted Development, Web Development. Ankara, Türkiye, open to work and freelance.">
 
 [Portfolio](https://yagozdemir.github.io/) · [LinkedIn](https://www.linkedin.com/in/ya%C4%9F%C4%B1z-%C3%B6zdemir-2a224a31a/) · [Email](mailto:yagozdemir0@gmail.com)
 
@@ -34,6 +30,4 @@ development.
 
 ---
 
-<div align="center">
-<sub>Explore. Build. Improve.</sub>
-</div>
+<img src="assets/footer.svg" width="100%" alt="Explore. Build. Improve.">
